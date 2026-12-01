@@ -44,7 +44,7 @@ Harness 是模型外面的那层运行环境，决定了模型能读什么文件
 - 想在一个 Harness 里自由切换多家模型，可以选 OpenCode 或 Pi 这类支持多模型的开源工具。
 - 想理解 Harness 由什么组成，或者想自己改造，可以看 DeepSeek Harness 这类插件化的开源项目。
 
-同济大学人工智能服务平台 [agi.tongji.edu.cn](https://agi.tongji.edu.cn) 提供免费的 DeepSeek 额度，也有开源的 Harness，生态比较丰富，简单任务和论文写作都可以用它来做。具体怎么登录和使用，请以平台页面为准。
+同济大学人工智能服务平台 [agi.tongji.edu.cn](https://agi.tongji.edu.cn) 提供免费的 DeepSeek 额度（需要校园网环境），配合开源且插件生态比较丰富的 DeepSeek Harness，简单任务和论文写作都可以用它来做。配置步骤见 [用同济 AGI 平台跑 DeepSeek Harness](/ai_coding/tongji_agi_dsh.md)。
 
 ## 组合调度，用强模型想，用便宜模型做
 
